@@ -46,4 +46,4 @@ path = "src/lib.rs"
 
 [dependencies]
 ahcl-kit-core = { path = "../ahcl-kit-core" }
-url = "=2.5.8"
+url = "=2.5.9"
